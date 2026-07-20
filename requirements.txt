@@ -1,0 +1,2 @@
+pydora>=2.3,<3
+ytmusicapi>=1.12,<2
